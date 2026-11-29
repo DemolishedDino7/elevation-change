@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:16+00:00",
+ "generated": "2026-11-29T21:50+00:00",
  "season": 2027,
  "season_label": "2026-27",
  "today": "2026-11-29",
@@ -89,11 +89,11 @@
   "ok": true,
   "days": 10,
   "events": 545,
-  "finals": 150,
-  "lines": 13,
+  "finals": 154,
+  "lines": 17,
   "error": null
  },
- "lines_seen": 1294,
+ "lines_seen": 1298,
  "next_west": "2026-11-14",
  "model": {
   "hca_pts": 2.8,
@@ -118,7 +118,7 @@
  "injuries": {
   "k": 0.215,
   "flagged": 94,
-  "games_adjusted": 3231,
+  "games_adjusted": 3229,
   "espn_reports": 0,
   "hand": 0
  },
