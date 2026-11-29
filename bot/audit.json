@@ -16,16 +16,11 @@
   13
  ],
  "score_mismatch": [],
- "missing_in_ours": [
-  "Wk 13: Penn State at Maryland — NCAA final 27-26, not final in our data"
- ],
+ "missing_in_ours": [],
  "missing_on_ncaa": [],
  "home_away": [],
  "division": [],
- "games_played": [
-  "Maryland: ours 11, matched to NCAA 12",
-  "Penn State: ours 11, matched to NCAA 12"
- ],
- "checked": 1529,
- "generated": "2026-11-28T23:58+00:00"
+ "games_played": [],
+ "checked": 1551,
+ "generated": "2026-11-29T07:56+00:00"
 }
