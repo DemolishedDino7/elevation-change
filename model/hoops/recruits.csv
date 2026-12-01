@@ -4445,120 +4445,119 @@ class,rank,rating,stars,name,school,school_abbr,position,state,enrolled,signed
 2026,286,85.57,3,Tobias Brinkley,,,SG,GA,0,0
 2026,287,85.55,3,Lat Ford,Washington Huskies,WASH,SG,WA,1,1
 2026,288,85.54,3,Mading Kuany,Georgia Bulldogs,UGA,SF,IA,1,1
-2026,289,85.37,3,Brisun Hammermeister,,,SF,FL,0,1
-2026,290,85.33,3,Elton Smith,,,PF,TX,0,0
-2026,291,85.33,3,Xavier Green,,,PG,TX,0,0
-2026,292,85.33,3,Jayden Joseph,,,PG,FL,0,0
-2026,293,85.33,3,Stephen Brown,,,PF,IL,0,0
-2026,294,85.33,3,Mathias Alessanco,South Carolina Gamecocks,SC,SF,GA,1,1
-2026,295,85.33,3,Luigi Suigo,Villanova Wildcats,NOVA,C,,1,1
-2026,296,85.33,3,Ognjen Srzentic,,,SG,,0,0
-2026,297,85.31,3,Aaron McGee,,,SG,VA,0,0
-2026,298,85.31,3,Bradley Floyd,,,CG,NC,0,0
-2026,299,85.07,3,Elijah Omar,,,PF,NV,0,0
-2026,300,85.03,3,Tim Winkler,,,C,FL,0,0
-2026,301,85.03,3,Mateo Rico,,,C,TX,0,0
-2026,302,85,3,David Ugonna Ike,Georgia Bulldogs,UGA,C,,1,1
-2026,303,85,3,Boden Williams,,,PG,OK,0,0
-2026,304,84.97,3,Sam Simmons,,,PG,KS,0,0
-2026,305,84.96,3,Cameron Ryans,,,SF,MI,0,0
-2026,306,84.95,3,Rajan Roberts,,,PG,FL,0,0
-2026,307,84.9,3,Daniel Patton,Ole Miss Rebels,MISS,SF,TX,1,1
-2026,308,84.9,3,BJ Ranson,,,SG,MD,0,0
-2026,309,84.73,3,Kosi Mgbejiofor,,,C,VA,0,0
-2026,310,84.73,3,Kenny Thompson,,,PF,NJ,0,0
-2026,311,84.73,3,Coleman Elkins,Texas Longhorns,TEX,C,NJ,1,1
-2026,312,84.67,3,Dovydas Buika,BYU Cougars,BYU,PG,,1,1
-2026,313,84.67,3,Kai McGrew,,,PF,IN,0,0
-2026,314,84.67,3,Matthys Mahop,,,SF,,0,0
-2026,315,84.67,3,Eric Fiedler,Colorado State Rams,CSU,PF,CO,0,1
-2026,316,84.67,3,Dikembe Shaw,,,PF,IN,0,0
-2026,317,84.57,3,Chris Kirkpatrick,Princeton Tigers,PRTN,SG,IL,1,1
-2026,318,84.4,3,Vincent Osazee,,,PF,MA,0,0
-2026,319,84.33,3,Phoenix Woodson,,,PF,TX,0,0
-2026,320,84.33,3,Diego Garavaglia,Rutgers Scarlet Knights,RU,SF,,1,1
-2026,321,84.33,3,Cole Edelen,,,PG,KY,0,0
-2026,322,84.33,3,Michael Nee,,,SG,IL,0,0
-2026,323,84.03,3,Evan Roberts,,,PG,FL,0,0
-2026,324,84,3,Navon Shabazz,,,SG,IA,0,0
-2026,325,84,3,Kamden McGilveary,,,SG,TX,0,0
-2026,326,84,3,Jayson Peterson,,,PF,MD,0,0
-2026,327,84,3,Endurance Aiyamenkhue,Arizona Wildcats,ARIZ,PF,,1,1
-2026,328,84,3,Denton Forsythe,,,PG,OK,0,0
-2026,329,84,3,Reece Davidson,,,SF,KY,0,0
-2026,330,84,3,Hudson Lucas,Nevada Wolf Pack,NEV,C,TX,1,1
-2026,331,83.67,3,Adam Boyd,,,PG,TX,0,1
-2026,332,83.67,3,Cameron Houindo,,,PF,,0,0
-2026,333,83.67,3,Lazar Stojkovic,St. John's Red Storm,St. John's,PF,,1,1
-2026,334,83.67,3,Traymaine Belanger,,,PF,FL,0,0
-2026,335,83.67,3,Ilia Frolov,Arkansas Razorbacks,ARK,C,,1,1
-2026,338,83.37,3,Anthony Spencer,,,C,TX,0,0
-2026,339,83.33,3,Dezhon Hall,,,SG,SC,0,0
-2026,340,83.33,3,Bryce Dixon,,,SG,TX,0,1
-2026,341,83.33,3,Jonathan Moss,,,PG,KY,0,0
-2026,342,83.33,3,Jachai Cantave,,,PG,TX,0,0
-2026,343,83.33,3,Miles Flemons,,,C,OK,0,0
-2026,344,83.1,3,Aiden Bolden,Middle Tennessee State Blue Raiders,MTSU,PF,FL,1,1
-2026,345,83,3,Joel Kabugi,,,SF,,0,0
-2026,346,83,3,Eli Herbert,,,CG,MO,0,1
-2026,347,83,3,Sawyer Dotson,,,PF,TX,0,0
-2026,348,83,3,Stefan Plisnic,VCU Rams,VCU,PF,FL,1,1
-2026,349,83,3,Will Openshaw,,,C,UT,0,1
-2026,350,83,3,Bryce Mella,,,SG,UT,0,1
-2026,351,83,3,Jhett Carter,,,SF,VA,0,0
-2026,352,83,3,TJ St. Louis,Alabama Crimson Tide,BAMA,C,CA,1,1
-2026,353,82.67,3,Yale Davis,,,PG,SC,0,0
-2026,354,82.67,3,Andrew Jensen,DePaul Blue Demons,DEP,PF,WI,1,1
-2026,355,82.67,3,Gildas Gimenez,,,SF,AZ,0,0
-2026,356,82.67,3,Justin Roman,,,SG,FL,0,0
-2026,357,82.67,3,Will Malual,,,PF,CA,0,0
-2026,358,82.67,3,Heimir Helgason,,,PF,FL,0,0
-2026,359,82.67,3,Carter Basquez,,,SG,CO,0,0
-2026,360,82.67,3,Promis N'Landu,,,PG,CA,0,0
-2026,361,82.67,3,Tre Paulding,,,SF,MO,0,0
-2026,362,82.67,3,Jonathan Dzabatou,,,PF,KS,0,0
-2026,363,82.67,3,Mohamed Ndao,,,SG,TX,0,0
-2026,364,82.67,3,Mason Lockett,DePaul Blue Demons,DEP,SG,IL,1,1
-2026,365,82.67,3,Harmon Hailemichael,,,C,ON,0,0
-2026,366,82.67,3,Alex Davis,,,PF,FL,0,0
-2026,367,82.67,3,Marcus Zelee,,,PG,TX,0,0
-2026,368,82.67,3,D.J. Ogoemeka,,,C,TX,0,0
-2026,369,82.67,3,Kyler Theophile,,,SF,FL,0,0
-2026,370,82.67,3,Kaloyan Kolev,,,SG,VA,0,0
-2026,371,82.67,3,D'Nharayane Vital,,,C,LA,0,0
-2026,372,82.67,3,Jaelon Germany,,,PG,TX,0,0
-2026,373,82.67,3,Devan Christion,,,PF,NV,0,0
-2026,374,82.67,3,Simeon Suguturaga,,,SF,UT,0,0
-2026,375,82.67,3,Keoni Sacco,,,PF,VA,0,0
-2026,376,82.67,3,Michael Parlow,,,SG,MD,0,0
-2026,377,82.67,3,Grant Mordini,Kansas Jayhawks,KAN,C,CT,1,1
-2026,378,82.67,3,Vuk Lazarevic,Ohio State Buckeyes,OHST,C,UT,1,1
-2026,379,82.67,3,Trey Hall,Texas Tech Red Raiders,TTU,SF,TX,1,1
-2026,380,82.67,3,Atticus Richmond,Kansas Jayhawks,KAN,PF,MA,1,1
-2026,381,82.4,3,Malloy Smith,North Carolina Tar Heels,UNC,PG,CA,1,1
-2026,382,82.33,3,Marco Varani,,,SF,NC,0,0
-2026,383,82.33,3,Tyrease Hunter,McNeese State Cowboys,MCN,CG,NJ,1,1
-2026,384,82.33,3,Archie McFadden,,,PG,FL,0,0
-2026,385,82.33,3,Dorion Bowen,,,SF,TN,0,0
-2026,386,82.33,3,Ylan Balde,,,SF,ON,0,0
-2026,387,82.33,3,Malik Fields,,,PG,NY,0,0
-2026,388,82.33,3,Hugo Facorat,,,C,GA,0,0
-2026,389,82.33,3,Eli Jolin,,,SG,CA,0,0
-2026,390,82.33,3,Noah George,,,CG,,0,0
-2026,391,82.33,3,Curtis Coleman,,,SF,NV,0,0
-2026,392,82.33,3,Anthony Granger,,,PF,AZ,0,0
-2026,393,82.33,3,Grady Payton,,,PF,MO,0,0
-2026,394,82.33,3,Anthony Hester,,,SG,AR,0,0
-2026,395,82.33,3,Cam Hailey,,,PG,OH,0,0
-2026,396,82.33,3,Nick Shrewsberry,Notre Dame Fighting Irish,ND,SG,IN,1,1
-2026,397,82.33,3,Peyton Miller,,,SG,GA,0,0
-2026,398,82.33,3,Levi Ball,,,SG,SC,0,0
-2026,399,82.33,3,Zyon Hawthorne,Kentucky Wildcats,UK,PG,WV,1,1
-2026,400,82.33,3,Eric Jacobsen,Colorado Buffaloes,COL,C,NH,1,1
-2026,401,82,3,William Gerdes,,,PF,IA,0,0
-2026,402,82,3,Ben Akoro,,,PF,IL,0,1
-2026,403,82,3,Kymani Weathers,,,PF,FL,0,0
-2026,404,82,3,Aiden Able,,,SG,MD,0,0
-2026,405,82,3,Jamese Jordan,,,C,VA,0,0
-2026,406,81.33,3,Elijah Garrett,,,PG,TX,0,0
-2026,407,80.67,3,Josh Goodwin,,,SG,TX,0,0
+2026,289,85.33,3,Elton Smith,,,PF,TX,0,0
+2026,290,85.33,3,Xavier Green,,,PG,TX,0,0
+2026,291,85.33,3,Jayden Joseph,,,PG,FL,0,0
+2026,292,85.33,3,Stephen Brown,,,PF,IL,0,0
+2026,293,85.33,3,Mathias Alessanco,South Carolina Gamecocks,SC,SF,GA,1,1
+2026,294,85.33,3,Luigi Suigo,Villanova Wildcats,NOVA,C,,1,1
+2026,295,85.33,3,Ognjen Srzentic,,,SG,,0,0
+2026,296,85.31,3,Aaron McGee,,,SG,VA,0,0
+2026,297,85.31,3,Bradley Floyd,,,CG,NC,0,0
+2026,298,85.07,3,Elijah Omar,,,PF,NV,0,0
+2026,299,85.03,3,Tim Winkler,,,C,FL,0,0
+2026,300,85.03,3,Mateo Rico,,,C,TX,0,0
+2026,301,85,3,David Ugonna Ike,Georgia Bulldogs,UGA,C,,1,1
+2026,302,85,3,Boden Williams,,,PG,OK,0,0
+2026,303,84.97,3,Sam Simmons,,,PG,KS,0,0
+2026,304,84.96,3,Cameron Ryans,,,SF,MI,0,0
+2026,305,84.95,3,Rajan Roberts,,,PG,FL,0,0
+2026,306,84.9,3,Daniel Patton,Ole Miss Rebels,MISS,SF,TX,1,1
+2026,307,84.9,3,BJ Ranson,,,SG,MD,0,0
+2026,308,84.73,3,Kosi Mgbejiofor,,,C,VA,0,0
+2026,309,84.73,3,Kenny Thompson,,,PF,NJ,0,0
+2026,310,84.73,3,Coleman Elkins,Texas Longhorns,TEX,C,NJ,1,1
+2026,311,84.67,3,Dovydas Buika,BYU Cougars,BYU,PG,,1,1
+2026,312,84.67,3,Kai McGrew,,,PF,IN,0,0
+2026,313,84.67,3,Matthys Mahop,,,SF,,0,0
+2026,314,84.67,3,Eric Fiedler,Colorado State Rams,CSU,PF,CO,0,1
+2026,315,84.67,3,Dikembe Shaw,,,PF,IN,0,0
+2026,316,84.57,3,Chris Kirkpatrick,Princeton Tigers,PRTN,SG,IL,1,1
+2026,317,84.4,3,Vincent Osazee,,,PF,MA,0,0
+2026,318,84.33,3,Phoenix Woodson,,,PF,TX,0,0
+2026,319,84.33,3,Diego Garavaglia,Rutgers Scarlet Knights,RU,SF,,1,1
+2026,320,84.33,3,Cole Edelen,,,PG,KY,0,0
+2026,321,84.33,3,Michael Nee,,,SG,IL,0,0
+2026,322,84.03,3,Evan Roberts,,,PG,FL,0,0
+2026,323,84,3,Navon Shabazz,,,SG,IA,0,0
+2026,324,84,3,Kamden McGilveary,,,SG,TX,0,0
+2026,325,84,3,Jayson Peterson,,,PF,MD,0,0
+2026,326,84,3,Endurance Aiyamenkhue,Arizona Wildcats,ARIZ,PF,,1,1
+2026,327,84,3,Denton Forsythe,,,PG,OK,0,0
+2026,328,84,3,Reece Davidson,,,SF,KY,0,0
+2026,329,84,3,Hudson Lucas,Nevada Wolf Pack,NEV,C,TX,1,1
+2026,330,83.67,3,Adam Boyd,,,PG,TX,0,1
+2026,331,83.67,3,Cameron Houindo,,,PF,,0,0
+2026,332,83.67,3,Lazar Stojkovic,St. John's Red Storm,St. John's,PF,,1,1
+2026,333,83.67,3,Traymaine Belanger,,,PF,FL,0,0
+2026,334,83.67,3,Ilia Frolov,Arkansas Razorbacks,ARK,C,,1,1
+2026,337,83.37,3,Anthony Spencer,,,C,TX,0,0
+2026,338,83.33,3,Dezhon Hall,,,SG,SC,0,0
+2026,339,83.33,3,Bryce Dixon,,,SG,TX,0,1
+2026,340,83.33,3,Jonathan Moss,,,PG,KY,0,0
+2026,341,83.33,3,Jachai Cantave,,,PG,TX,0,0
+2026,342,83.33,3,Miles Flemons,,,C,OK,0,0
+2026,343,83.1,3,Aiden Bolden,Middle Tennessee State Blue Raiders,MTSU,PF,FL,1,1
+2026,344,83,3,Joel Kabugi,,,SF,,0,0
+2026,345,83,3,Eli Herbert,,,CG,MO,0,1
+2026,346,83,3,Sawyer Dotson,,,PF,TX,0,0
+2026,347,83,3,Stefan Plisnic,VCU Rams,VCU,PF,FL,1,1
+2026,348,83,3,Will Openshaw,,,C,UT,0,1
+2026,349,83,3,Bryce Mella,,,SG,UT,0,1
+2026,350,83,3,Jhett Carter,,,SF,VA,0,0
+2026,351,83,3,TJ St. Louis,Alabama Crimson Tide,BAMA,C,CA,1,1
+2026,352,82.67,3,Yale Davis,,,PG,SC,0,0
+2026,353,82.67,3,Andrew Jensen,DePaul Blue Demons,DEP,PF,WI,1,1
+2026,354,82.67,3,Gildas Gimenez,,,SF,AZ,0,0
+2026,355,82.67,3,Justin Roman,,,SG,FL,0,0
+2026,356,82.67,3,Will Malual,,,PF,CA,0,0
+2026,357,82.67,3,Heimir Helgason,,,PF,FL,0,0
+2026,358,82.67,3,Carter Basquez,,,SG,CO,0,0
+2026,359,82.67,3,Promis N'Landu,,,PG,CA,0,0
+2026,360,82.67,3,Tre Paulding,,,SF,MO,0,0
+2026,361,82.67,3,Jonathan Dzabatou,,,PF,KS,0,0
+2026,362,82.67,3,Mohamed Ndao,,,SG,TX,0,0
+2026,363,82.67,3,Mason Lockett,DePaul Blue Demons,DEP,SG,IL,1,1
+2026,364,82.67,3,Harmon Hailemichael,,,C,ON,0,0
+2026,365,82.67,3,Alex Davis,,,PF,FL,0,0
+2026,366,82.67,3,Marcus Zelee,,,PG,TX,0,0
+2026,367,82.67,3,D.J. Ogoemeka,,,C,TX,0,0
+2026,368,82.67,3,Kyler Theophile,,,SF,FL,0,0
+2026,369,82.67,3,Kaloyan Kolev,,,SG,VA,0,0
+2026,370,82.67,3,D'Nharayane Vital,,,C,LA,0,0
+2026,371,82.67,3,Jaelon Germany,,,PG,TX,0,0
+2026,372,82.67,3,Devan Christion,,,PF,NV,0,0
+2026,373,82.67,3,Simeon Suguturaga,,,SF,UT,0,0
+2026,374,82.67,3,Keoni Sacco,,,PF,VA,0,0
+2026,375,82.67,3,Michael Parlow,,,SG,MD,0,0
+2026,376,82.67,3,Grant Mordini,Kansas Jayhawks,KAN,C,CT,1,1
+2026,377,82.67,3,Vuk Lazarevic,Ohio State Buckeyes,OHST,C,UT,1,1
+2026,378,82.67,3,Trey Hall,Texas Tech Red Raiders,TTU,SF,TX,1,1
+2026,379,82.67,3,Atticus Richmond,Kansas Jayhawks,KAN,PF,MA,1,1
+2026,380,82.4,3,Malloy Smith,North Carolina Tar Heels,UNC,PG,CA,1,1
+2026,381,82.33,3,Marco Varani,,,SF,NC,0,0
+2026,382,82.33,3,Tyrease Hunter,McNeese State Cowboys,MCN,CG,NJ,1,1
+2026,383,82.33,3,Archie McFadden,,,PG,FL,0,0
+2026,384,82.33,3,Dorion Bowen,,,SF,TN,0,0
+2026,385,82.33,3,Ylan Balde,,,SF,ON,0,0
+2026,386,82.33,3,Malik Fields,,,PG,NY,0,0
+2026,387,82.33,3,Hugo Facorat,,,C,GA,0,0
+2026,388,82.33,3,Eli Jolin,,,SG,CA,0,0
+2026,389,82.33,3,Noah George,,,CG,,0,0
+2026,390,82.33,3,Curtis Coleman,,,SF,NV,0,0
+2026,391,82.33,3,Anthony Granger,,,PF,AZ,0,0
+2026,392,82.33,3,Grady Payton,,,PF,MO,0,0
+2026,393,82.33,3,Anthony Hester,,,SG,AR,0,0
+2026,394,82.33,3,Cam Hailey,,,PG,OH,0,0
+2026,395,82.33,3,Nick Shrewsberry,Notre Dame Fighting Irish,ND,SG,IN,1,1
+2026,396,82.33,3,Peyton Miller,,,SG,GA,0,0
+2026,397,82.33,3,Levi Ball,,,SG,SC,0,0
+2026,398,82.33,3,Zyon Hawthorne,Kentucky Wildcats,UK,PG,WV,1,1
+2026,399,82.33,3,Eric Jacobsen,Colorado Buffaloes,COL,C,NH,1,1
+2026,400,82,3,William Gerdes,,,PF,IA,0,0
+2026,401,82,3,Ben Akoro,,,PF,IL,0,1
+2026,402,82,3,Kymani Weathers,,,PF,FL,0,0
+2026,403,82,3,Aiden Able,,,SG,MD,0,0
+2026,404,82,3,Jamese Jordan,,,C,VA,0,0
+2026,405,81.33,3,Elijah Garrett,,,PG,TX,0,0
+2026,406,80.67,3,Josh Goodwin,,,SG,TX,0,0
