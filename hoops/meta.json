@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:41+00:00",
+ "generated": "2026-12-03T22:16+00:00",
  "season": 2027,
  "season_label": "2026-27",
  "today": "2026-12-03",
@@ -90,10 +90,10 @@
   "days": 10,
   "events": 498,
   "finals": 136,
-  "lines": 24,
+  "lines": 35,
   "error": null
  },
- "lines_seen": 1437,
+ "lines_seen": 1448,
  "next_west": "2026-11-14",
  "model": {
   "hca_pts": 2.8,
