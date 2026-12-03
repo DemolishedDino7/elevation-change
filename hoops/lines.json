@@ -8478,111 +8478,147 @@
 "seen": "2026-12-03T03:05+00:00"
 },
 "401916292": {
-"spread": -37.5,
-"total": 143.5,
+"spread": -36.5,
+"total": 142.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401921143": {
 "spread": 2.5,
 "total": 148.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401919206": {
 "spread": -1.5,
 "total": 141.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401928626": {
-"spread": -9.5,
+"spread": -10.5,
 "total": 159.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401920955": {
 "spread": 1.5,
-"total": 149.5,
+"total": 151.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401919207": {
-"spread": 4.5,
-"total": 148.5,
-"provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
-},
-"401913419": {
-"spread": -2.5,
-"total": 140.5,
-"provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
-},
-"401913417": {
-"spread": -1.5,
+"spread": 3.5,
 "total": 147.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
+},
+"401913419": {
+"spread": -1.5,
+"total": 137.5,
+"provider": "DraftKings",
+"seen": "2026-12-03T15:49+00:00"
+},
+"401913417": {
+"spread": 1.5,
+"total": 149.5,
+"provider": "DraftKings",
+"seen": "2026-12-03T15:49+00:00"
 },
 "401911526": {
 "spread": -4.5,
 "total": 141.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401913418": {
-"spread": -3.5,
-"total": 154.5,
+"spread": -2.5,
+"total": 151.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401913420": {
 "spread": -5.5,
-"total": 159.5,
+"total": 158.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401917378": {
-"spread": 10.5,
-"total": 146.5,
+"spread": 8.5,
+"total": 147.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401917379": {
-"spread": -5.5,
-"total": 171.5,
+"spread": -4.5,
+"total": 173.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401917376": {
-"spread": -11.5,
-"total": 143.5,
+"spread": -9.5,
+"total": 141.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401917375": {
-"spread": 5.5,
-"total": 145.5,
+"spread": 6.5,
+"total": 143.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401917374": {
 "spread": -6.5,
-"total": 164.5,
+"total": 166.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401913416": {
-"spread": -6.5,
-"total": 154.5,
+"spread": -4.5,
+"total": 153.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
 },
 "401917377": {
-"spread": -13.5,
+"spread": -12.5,
 "total": 147.5,
 "provider": "DraftKings",
-"seen": "2026-12-03T03:05+00:00"
+"seen": "2026-12-03T15:49+00:00"
+},
+"401920696": {
+"spread": 1.5,
+"total": 136.5,
+"provider": "DraftKings",
+"seen": "2026-12-03T15:49+00:00"
+},
+"401922225": {
+"spread": -1.5,
+"total": 162.5,
+"provider": "DraftKings",
+"seen": "2026-12-03T15:49+00:00"
+},
+"401920203": {
+"spread": -30.5,
+"total": 137.5,
+"provider": "DraftKings",
+"seen": "2026-12-03T15:49+00:00"
+},
+"401911281": {
+"spread": -1.5,
+"total": 146.5,
+"provider": "DraftKings",
+"seen": "2026-12-03T15:49+00:00"
+},
+"401928391": {
+"spread": -9.5,
+"total": 145.5,
+"provider": "DraftKings",
+"seen": "2026-12-03T15:49+00:00"
+},
+"401925068": {
+"spread": 2.5,
+"total": 140.5,
+"provider": "DraftKings",
+"seen": "2026-12-03T15:49+00:00"
 }
 }
