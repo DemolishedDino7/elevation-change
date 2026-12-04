@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T04:47+00:00",
+ "generated": "2026-12-04T09:57+00:00",
  "season": 2027,
  "season_label": "2026-27",
- "today": "2026-12-03",
+ "today": "2026-12-04",
  "week": 6,
  "first_day": "2026-11-01",
  "games_in_ratings": 1709,
@@ -88,8 +88,8 @@
  "espn": {
   "ok": true,
   "days": 10,
-  "events": 498,
-  "finals": 159,
+  "events": 449,
+  "finals": 100,
   "lines": 23,
   "error": null
  },
@@ -118,7 +118,7 @@
  "injuries": {
   "k": 0.215,
   "flagged": 98,
-  "games_adjusted": 3195,
+  "games_adjusted": 3189,
   "espn_reports": 0,
   "hand": 0
  },
