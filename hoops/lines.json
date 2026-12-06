@@ -8757,7 +8757,7 @@
 "spread": -1.5,
 "total": 151.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401909754": {
 "spread": -10.5,
@@ -9403,74 +9403,206 @@
 },
 "401921881": {
 "spread": -7.5,
-"total": 155.5,
+"total": 154.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401902284": {
 "spread": -6.5,
 "total": 156.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401909791": {
-"spread": 5.5,
-"total": 154.5,
+"spread": 6.5,
+"total": 153.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401906855": {
-"spread": -3.5,
+"spread": -4.5,
 "total": 146.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401918059": {
 "spread": 9.5,
 "total": 151.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401920749": {
 "spread": 1.5,
-"total": 144.5,
+"total": 147.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401920282": {
-"spread": 2.5,
-"total": 138.5,
+"spread": 3.5,
+"total": 141.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401925776": {
 "spread": 1.5,
-"total": 147.5,
+"total": 149.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401929382": {
 "spread": -10.5,
 "total": 170.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401929364": {
 "spread": -10.5,
-"total": 150.5,
+"total": 149.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401920800": {
-"spread": -28.5,
+"spread": -30.5,
 "total": 152.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
 },
 "401920311": {
-"spread": 8.5,
+"spread": 7.5,
 "total": 167.5,
 "provider": "DraftKings",
-"seen": "2026-12-05T21:56+00:00"
+"seen": "2026-12-06T04:15+00:00"
+},
+"401906776": {
+"spread": -32.5,
+"total": 139.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401921822": {
+"spread": -13.5,
+"total": 138.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401924766": {
+"spread": -7.5,
+"total": 129.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401923396": {
+"spread": -10.5,
+"total": 142.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401921194": {
+"spread": -4.5,
+"total": 127.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401918078": {
+"spread": -26.5,
+"total": 146.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401912217": {
+"spread": -15.5,
+"total": 151.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401909732": {
+"spread": 11.5,
+"total": 145.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401925823": {
+"spread": -15.5,
+"total": 145.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401924878": {
+"spread": 1.5,
+"total": 134.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401924860": {
+"spread": 3.5,
+"total": 162.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401924846": {
+"spread": -5.5,
+"total": 140.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401919009": {
+"spread": -4.5,
+"total": 134.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401911340": {
+"spread": -6.5,
+"total": 148.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401911257": {
+"spread": -24.5,
+"total": 160.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401911315": {
+"spread": 5.5,
+"total": 129.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401926785": {
+"spread": -2.5,
+"total": 133.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401925833": {
+"spread": -26.5,
+"total": 143.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401922050": {
+"spread": -9.5,
+"total": 157.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401920812": {
+"spread": -49.5,
+"total": 167.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401917561": {
+"spread": -11.5,
+"total": 133.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
+},
+"401925868": {
+"spread": 10.5,
+"total": 141.5,
+"provider": "DraftKings",
+"seen": "2026-12-06T04:15+00:00"
 }
 }
