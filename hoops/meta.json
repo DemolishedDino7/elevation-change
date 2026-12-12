@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12T06:30+00:00",
+ "generated": "2026-12-12T07:07+00:00",
  "season": 2027,
  "season_label": "2026-27",
- "today": "2026-12-11",
+ "today": "2026-12-12",
  "week": 7,
  "first_day": "2026-11-01",
  "games_in_ratings": 2141,
@@ -88,8 +88,8 @@
  "espn": {
   "ok": true,
   "days": 10,
-  "events": 402,
-  "finals": 90,
+  "events": 437,
+  "finals": 36,
   "lines": 91,
   "error": null
  },
