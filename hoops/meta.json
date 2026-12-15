@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15T11:32+00:00",
+ "generated": "2026-12-15T16:59+00:00",
  "season": 2027,
  "season_label": "2026-27",
  "today": "2026-12-15",
  "week": 8,
  "first_day": "2026-11-01",
- "games_in_ratings": 2296,
+ "games_in_ratings": 2312,
  "teams": 366,
  "backtest": {
   "seasons": "2021-22 to 2025-26",
@@ -117,8 +117,8 @@
  },
  "injuries": {
   "k": 0.215,
-  "flagged": 130,
-  "games_adjusted": 3107,
+  "flagged": 129,
+  "games_adjusted": 3115,
   "espn_reports": 0,
   "hand": 0
  },
