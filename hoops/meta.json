@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:35+00:00",
+ "generated": "2026-12-19T18:34+00:00",
  "season": 2027,
  "season_label": "2026-27",
  "today": "2026-12-19",
@@ -90,7 +90,7 @@
   "days": 10,
   "events": 347,
   "finals": 59,
-  "lines": 78,
+  "lines": 71,
   "error": null
  },
  "lines_seen": 2063,
