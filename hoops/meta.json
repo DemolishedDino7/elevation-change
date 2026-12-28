@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T12:25+00:00",
+ "generated": "2026-12-28T23:19+00:00",
  "season": 2027,
  "season_label": "2026-27",
  "today": "2026-12-28",
  "week": 10,
  "first_day": "2026-11-01",
- "games_in_ratings": 2756,
+ "games_in_ratings": 2760,
  "teams": 366,
  "backtest": {
   "seasons": "2021-22 to 2025-26",
@@ -89,11 +89,11 @@
   "ok": true,
   "days": 10,
   "events": 415,
-  "finals": 4,
-  "lines": 15,
+  "finals": 14,
+  "lines": 46,
   "error": null
  },
- "lines_seen": 2242,
+ "lines_seen": 2274,
  "next_west": "2026-11-14",
  "model": {
   "hca_pts": 2.8,
@@ -117,14 +117,14 @@
  },
  "injuries": {
   "k": 0.215,
-  "flagged": 176,
-  "games_adjusted": 2845,
+  "flagged": 177,
+  "games_adjusted": 2841,
   "espn_reports": 0,
   "hand": 0
  },
+ "last_full": "2026-12-28",
  "bracket": {
   "generated": "2026-12-28T12:25+00:00",
   "champion": 356
- },
- "last_full": "2026-12-28"
+ }
 }
