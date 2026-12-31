@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:29+00:00",
+ "generated": "2026-12-31T20:57+00:00",
  "season": 2027,
  "season_label": "2026-27",
  "today": "2026-12-31",
@@ -89,8 +89,8 @@
   "ok": true,
   "days": 10,
   "events": 520,
-  "finals": 134,
-  "lines": 34,
+  "finals": 136,
+  "lines": 33,
   "error": null
  },
  "lines_seen": 2385,
@@ -118,7 +118,7 @@
  "injuries": {
   "k": 0.215,
   "flagged": 173,
-  "games_adjusted": 2730,
+  "games_adjusted": 2729,
   "espn_reports": 0,
   "hand": 0
  },
